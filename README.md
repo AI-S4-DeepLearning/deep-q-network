@@ -1,4 +1,4 @@
-# Deep Q-learning
+# Deep Q-network
 
 
 ## Introductie
@@ -8,7 +8,7 @@ In deze opdracht gaan we aan de slag met een complexer probleem: de Target Termi
 
 Er zijn in de simulatieomgeving 5 observaties, waarvan er 4 continu zijn: de coördinaten en de snelheden van het vliegtuig. De vijfde observatie is hoeveel targets er nog bestaan. We kunnen dit niet meer met een tabel leren, want die zou snel te groot worden.
 
-De oplossing is om de tabel te vervangen door een function approximator. We gebruiken een neuraal netwerk om de functie te benaderen, die eerst door de tabel werd vertegenwoordigd. Het algoritme dat hierbij hoort heet Deep Q-learning, de complete oplossing noemen we een Deep Q-learning Network (DQN). De pseudocode voor het algoritme uit het originele [paper van Mnih et al. (2013)](https://arxiv.org/abs/1312.5602) staat hieronder:
+De oplossing is om de tabel te vervangen door een function approximator. We gebruiken een neuraal netwerk om de functie te benaderen, die eerst door de tabel werd vertegenwoordigd. Het algoritme dat hierbij hoort heet Deep Q-learning, de complete oplossing noemen we een Deep Q-Network (DQN). De pseudocode voor het algoritme uit het originele [paper van Mnih et al. (2013)](https://arxiv.org/abs/1312.5602) staat hieronder:
 
 ![DQN-algoritme](img/dqn_algorithm.png "DQN-algoritme")
 
