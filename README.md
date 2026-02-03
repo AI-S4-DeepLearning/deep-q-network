@@ -4,7 +4,7 @@
 ## Introductie
 In de problemen tot nu toe hebben we het hele Markov Decision Process kunnen modelleren. We konden de value function kwijt in tabelvorm, die door een algoritme wordt gevuld om het beste gedrag aan te leren.
 
-In deze opdracht gaan we aan de slag met een complexer probleem: de Target Terminator (ontwikkeld door Finn de Graaf, Bas de Blok en Joris Heemskerk). 
+In deze opdracht gaan we aan de slag met een complexer probleem: de Target Terminator (ontwikkeld door alumni Finn de Graaf, Bas de Blok en Joris Heemskerk). 
 
 Er zijn in de simulatieomgeving 5 observaties, waarvan er 4 continu zijn: de coördinaten en de snelheden van het vliegtuig. De vijfde observatie is hoeveel targets er nog bestaan. We kunnen dit niet meer met een tabel leren, want die zou snel te groot worden.
 
